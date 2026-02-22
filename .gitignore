@@ -1,0 +1,17 @@
+# Build artifacts
+*.class
+*.exe
+*.o
+
+# Output files
+results.csv
+
+# Generated report files
+Assignment6_Report.docx
+Assignment6_Report.html
+Assignment6_Report.md
+generate_report.py
+
+# OS files
+Thumbs.db
+.DS_Store
